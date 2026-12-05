@@ -5,6 +5,8 @@ import { AppService } from './app.service.js';
 import { DatabaseModule } from './database/database.module.js';
 import { UsersModule } from './users/users.module.js';
 import { AuthModule } from './auth/auth.module.js';
+import { PartsModule } from './parts/parts.module.js';
+import { DevicesModule } from './devices/devices.module.js';
 
 
 @Module({
@@ -13,8 +15,10 @@ import { AuthModule } from './auth/auth.module.js';
     DatabaseModule,
     UsersModule,
     AuthModule,
+    PartsModule,
+    DevicesModule,
   ],
   controllers: [AppController],
   providers: [AppService],
 })
-export class AppModule {}
+export class AppModule { }
